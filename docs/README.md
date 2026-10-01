@@ -26,6 +26,7 @@ Owner: Nerses Malakjan ([nerses.xyz](https://www.nerses.xyz)) · Corpus compiled
 | [`05-market-landscape.md`](05-market-landscape.md) | Competitive layers, audiences, the story stack, open market questions |
 | [`06-product-and-crowdfunding.md`](06-product-and-crowdfunding.md) | Product architecture, precedents, campaign blueprint, decision gates |
 | [`07-research-log.md`](07-research-log.md) | Methods, tool quirks, confidence ledger, next-step menu |
+| [`08-backup-and-recovery.md`](08-backup-and-recovery.md) | GitHub mirror: sync & restore procedures, credential handling |
 
 ## Dataset snapshot (gathered 2026-10-01)
 

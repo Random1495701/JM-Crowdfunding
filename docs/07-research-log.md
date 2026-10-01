@@ -77,6 +77,8 @@ Consolidated from all documents — each has an owner-route in its home doc:
 | Dataset | `data/john-martin-images.json` | 268 records, gathered 2026-10-01 |
 | Gather pipeline | `scripts/gather-images.mjs` | Re-runnable: Commons walk + Met + Cleveland APIs |
 | Documentation exporter | `scripts/export-docs.mjs` | Regenerates `04-image-catalog-full.md` from the dataset (`bun run scripts/export-docs.mjs`) |
-| This corpus | `docs/*.md` | The exploration dossier (7 files + README) |
+| This corpus | `docs/*.md` | The exploration dossier (8 files + README) |
 | Dashboard | `/` route ("The John Martin Archive") | Interactive companion: filter/search/detail/CSV export |
 | Database | Prisma + SQLite (`ArtworkImage`) | Powers the dashboard APIs |
+| GitHub mirror | https://github.com/Random1495701/JM-Crowdfunding (private) | Remote backup, synced after every session — see `08-backup-and-recovery.md` |
+| Backup sync script | `scripts/backup.sh` | One-command commit + push to the mirror |

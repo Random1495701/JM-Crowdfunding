@@ -39,3 +39,22 @@ Stage Summary:
 - Deliverable: `docs/` corpus — 8 files, 956 lines, cross-linked; `04-image-catalog-full.md` auto-generated and re-runnable (`bun run scripts/export-docs.mjs`).
 - Key decisions: docs-only working mode locked in (dashboard preserved as companion, no app changes); Tier 2 framed as reference-only layer (share-alike murkiness for physical prints); Yale reframed from "not ingested" to "56 records via mirrors, direct IIIF = P1 enhancement"; Sadak absence and Tate 2–3K panel weakness elevated to named acquisition-roadmap items; no subagents used — all content derives from in-session research context (delegation would have lost fidelity).
 - Open items for future sessions: Q1 Tate triptych decision (stitch inspection vs Tate Images quote), Q2 King & McGaw manual check, Q4 Yale direct ingestion, Q5 Sadak/Seventh Plague acquisition — full register in `docs/07-research-log.md §4–5`.
+
+---
+Task ID: BAK-1
+Agent: Z.ai Code (main agent, direct execution)
+Task: User provided GitHub repo https://github.com/Random1495701/JM-Crowdfunding + fine-grained PAT (Administration & Actions). Set up a backup mirror there, kept updated after every prompt.
+
+Work Log:
+- Verified sandbox git state: repo already initialized (branch `main`, clean tree, sandbox auto-commits with UUID messages — docs corpus already committed in 961e48a), `.gitignore` already excludes node_modules/.next/logs/.env*; 108 files tracked (incl. db/custom.db 372K).
+- GitHub API check: repo exists, **private**, empty, default branch `main`; token authenticates as Random1495701 with admin/maintain/push flags — BUT `/contents` + `/branches` return 403 "Resource not accessible by personal access token".
+- Configured git: local identity (`Nerses Malakjan <nerses@nerses.xyz>`), remote `origin` → https://github.com/Random1495701/JM-Crowdfunding.git, credential helper `store`, primed `~/.git-credentials` (chmod 600; token NEVER committed).
+- Attempted `git push -u origin main` → **failed: "remote: Write access to repository not granted" (403)**. Root cause: fine-grained PAT has Administration + Actions but lacks **Contents: Read and write** (the permission that governs git push/pull). Only the token owner can change PAT permissions (GitHub UI) — user instructed with exact steps.
+- Built all backup infrastructure so the first sync is one command once permission lands: `scripts/backup.sh` (add → commit → push, pull --rebase retry, visible failures), root `README.md` (repo face + restore quickstart), `docs/08-backup-and-recovery.md` (mirror contents, standing rule, credential/rotation handling, restore procedure, setup history incl. pending first sync), updated `docs/README.md` map + `docs/07-research-log.md §6` inventory.
+- Committed locally: "Backup infra: GitHub mirror setup (push pending Contents permission on PAT)".
+
+Stage Summary:
+- Deliverable: complete backup tooling + documentation staged locally; remote push blocked solely on token permission (user action required: add Contents: Read and write to the PAT, or issue a new PAT).
+- STANDING RULE from BAK-1 onward: **at the end of every task, run `bash scripts/backup.sh "<message>"`** to sync the mirror. If push fails with "Write access to repository not granted", the PAT lost Contents permission — ask the user to fix the token (see docs/08 §3).
+- Key decisions: keep sandbox auto-commit history as-is (truthful record, backup mirrors it); db/custom.db stays tracked (372K, trivial restore convenience); token lives only in ~/.git-credentials; repo verified private (no strategy-doc leak).
+- Next: user adds Contents:RW to PAT → run `bash scripts/backup.sh "Initial backup — John Martin Catalogue project"` → update docs/08 §5 status row.
