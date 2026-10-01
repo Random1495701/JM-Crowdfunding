@@ -22,3 +22,20 @@ Stage Summary:
 - Key artifacts: `scripts/gather-images.mjs` (re-runnable pipeline), `data/john-martin-images.json` (raw dataset), `prisma/schema.prisma` + SQLite db, `src/app/api/images/*` (APIs), `src/app/page.tsx` + `src/components/archive/*` + `src/lib/archive-meta.ts` (UI + taxonomy), `src/instrumentation.ts` + `next.config.ts` (image pipeline).
 - Key decisions: exclude non-our-Martin works via Wikidata Q937096; keep cross-source duplicates (different scans/licences of same work = feature for sourcing comparison); include sub-A4 scans for completeness with resolution filters rather than hard cutoff; route all imagery through the Next image optimizer for caching + burst-resistance.
 - Known limitations: institution "unknown" for ~97 records (metadata absent at source); Tate triptych hi-res still requires Tate Images licensing (free scans are ~2–3K px); licence data machine-read at gather time — re-verify before commercial use.
+
+---
+Task ID: DOC-1
+Agent: Z.ai Code (main agent, direct execution)
+Task: Working-mode change requested by user — from now on, exploration only + cohesive .md documentation (no app-building unless explicitly requested). Deliverable: convert all exploration to date into a documentation corpus.
+
+Work Log:
+- Read worklog + dataset structure (`data/john-martin-images.json`, 268 records) + taxonomy (`src/lib/archive-meta.ts`); confirmed dashboard untouched.
+- Queried dataset for exact numbers: Met (5) / Tate (7) record details, the 15 free ≥6,000px scans, key-title searches (Sadak = 0 records — flagged as gap; Seventh Plague only 1,600px; Tate triptych panels individually 2.2–3.1Kpx), 24 Rijksmuseum CC0 "Fotoreproductie" Paradise Lost plates (~5.7Kpx), Tier-2 composition (Louvre visitor photos CC BY-SA 2.0, Wellcome CC BY 4.0, MFAH 900px CC BY-SA 4.0).
+- Wrote `scripts/export-docs.mjs` — documentation generator: reads the dataset JSON, emits `docs/04-image-catalog-full.md` (complete 268-record inventory tiered by freedom of use: quick index of 30 largest scans, tier sections with linked source pages, dataset snapshot, caveats) + prints aggregate stats. Verified: 268/268 records emitted, script asserts row-count integrity.
+- Hand-wrote the analysis corpus: `docs/README.md` (index/glossary), `01-project-brief.md`, `02-legal-and-licensing.md` (verdict, source policy matrix, 8-item risk register, sourcing playbook, Tate Images routes), `03-image-database.md` (resolution ladder vs product fit, "elephant fifteen", marquee works, mezzotint axis, named gaps, acquisition roadmap, data-hygiene protocol), `05-market-landscape.md`, `06-product-and-crowdfunding.md` (product architecture bound to sourcing reality, precedents, campaign blueprint, decision gates), `07-research-log.md` (tool quirks, confidence ledger, open-questions register Q1–Q8, prioritised next-step menu).
+- Fixed README typo; refined doc 02 Rijksmuseum row (CC0, not just "PD") and Tier-2 risk description to match actual data. `bun run lint` → exit 0.
+
+Stage Summary:
+- Deliverable: `docs/` corpus — 8 files, 956 lines, cross-linked; `04-image-catalog-full.md` auto-generated and re-runnable (`bun run scripts/export-docs.mjs`).
+- Key decisions: docs-only working mode locked in (dashboard preserved as companion, no app changes); Tier 2 framed as reference-only layer (share-alike murkiness for physical prints); Yale reframed from "not ingested" to "56 records via mirrors, direct IIIF = P1 enhancement"; Sadak absence and Tate 2–3K panel weakness elevated to named acquisition-roadmap items; no subagents used — all content derives from in-session research context (delegation would have lost fidelity).
+- Open items for future sessions: Q1 Tate triptych decision (stitch inspection vs Tate Images quote), Q2 King & McGaw manual check, Q4 Yale direct ingestion, Q5 Sadak/Seventh Plague acquisition — full register in `docs/07-research-log.md §4–5`.

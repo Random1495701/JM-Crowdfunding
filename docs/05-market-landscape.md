@@ -1,0 +1,58 @@
+# 05 · Market Landscape
+
+> **Exploration dossier** · October 2026
+> Confidence note: competitor scanning was partially rate-limited during research (see `07 § Tooling quirks`); findings marked **[verified]** were confirmed on live pages, others are directional pending a manual double-check pass.
+
+---
+
+## 1. The layer model
+
+Every John Martin image sold today sits in one of four layers. None of them occupies the tier this project targets.
+
+| Layer | Who / where | Price points | Threat to us |
+| --- | --- | --- | --- |
+| **Commodity posters** | Etsy sellers, Amazon, Walmart marketplace | **[verified]** Etsy CA$19–48; mass posters c. $10–30 | None — different buyer, different quality promise |
+| **Hand-painted replicas** | Commission painters on art-replica sites | ~$250 **[verified as a price point, single seller sampled]** | None — one-off craft, not editioned product |
+| **Museum retail / print-on-demand** | King & McGaw (UK, holds Tate etc. licences), museum shops | **Pricing TBD** — site search failed during the research pass; this is the one real gap in the competitive picture | Indirect — proves demand, but their model is open-ended POD, not numbered editions |
+| **Premium limited editions** | — | — | **VACANT.** No James Jean-tier offering (numbered, certified, premium paper, collector packaging) exists for Martin **[directional — needs the manual re-scan]** |
+
+**The whitespace thesis:** Martin's brand equity (Tate retrospective, apocalyptic-sublime aesthetic, deep story stack) is monetised today only at the commodity layer. The premium limited-edition layer — the one where an operator with crowdfunding expertise and design taste competes on curation, not on price — is empty.
+
+## 2. Audiences
+
+| Segment | Why they convert | Where they gather |
+| --- | --- | --- |
+| Art-print collectors, "dark academia" taste | The aesthetic is exactly the current mood; premium framing culture | Framer communities, r/ArtPrints-adjacent, Instagram |
+| *Paradise Lost* / Milton readership | The mezzotint series is canonical illustration of Milton | Milton societies, university humanities, book-tok/bookstagram |
+| Disaster-cinema & epic sci-fi fans | Martin is the visual ancestor of that cinema; the "concept artist before concept art" angle | Genre communities, YouTube video-essay audiences |
+| British Romantic / Victorian collectors | Gap-filling a collection between Turner and the Pre-Raphaelites | Auction watchers, Art UK browsers |
+| **Existing Martin micro-communities** | Already evangelists: wojm.org.uk (the John Martin appreciation society), Haydon Bridge heritage community (his birthplace), the "Mad Martins" album project | Ready-made launch amplifiers |
+
+## 3. Narrative assets (the story stack)
+
+Copy-ready beats for the campaign, in rough priority order:
+
+1. **The most popular painter in Britain** — audiences queued and paid admission to see his one-man shows; the people's painter against the academy.
+2. **Cancelled by the critics** — Ruskin's contempt; death in near-obscurity; posthumous rehabilitation.
+3. **The 2011–12 Tate "Apocalypse" retrospective** — modern validation, exhibition-hall nostalgia.
+4. **The brother who burned York Minster** (1829) — the family Gothic drama.
+5. **The engineer of London** — his sewage/ventilation schemes for the capital; painter of catastrophes, designer of infrastructure.
+6. **The visual prophet of disaster cinema** — every apocalypse blockbuster descends from *The Great Day of His Wrath*.
+7. **The original crowdfunder** — his *Paradise Lost* mezzotints issued by subscription in parts, 1824–27: the campaign writes itself ("we are finishing what he started").
+8. **A private collection hero** — *Belshazzar's Feast* itself is privately held; the folio brings the inaccessible home.
+
+## 4. Positioning sketch
+
+> *Numbered editions of the apocalyptic sublime — museum-grade scans, certified and archived, of the painter Victorian England queued to see and the academy tried to forget.*
+
+Differential vs every existing layer: **certified editions + provenance discipline** (the tier system and credit-line practice from `02`) turned from compliance chore into product feature — each print ships with its source file's licence provenance.
+
+## 5. Open questions
+
+| # | Question | How to close it |
+| --- | --- | --- |
+| 5.1 | King & McGaw pricing for Martin prints (and whether they even carry him) | Manual site browse (search URL failed in the automated pass) |
+| 5.2 | Redbubble / Society6 Martin inventory | Manual scan — establishes the true commodity ceiling |
+| 5.3 | eBay sold-listings history for Martin posters/prints | Price-anchor data for the premium ladder |
+| 5.4 | Auction results for Martin originals (as PR price-anchors: "an original fetched $X; ours is the certified way to own the image") | Public auction databases |
+| 5.5 | Full operator crowdfunding tally (for campaign credibility copy) | Nerses's own KS/BackerKit records |
