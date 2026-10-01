@@ -72,3 +72,17 @@ Work Log:
 Stage Summary:
 - The GitHub mirror at https://github.com/Random1495701/JM-Crowdfunding is live and current (109 tracked files: docs corpus, dataset, scripts, dashboard source, db).
 - STANDING RULE remains: run `bash scripts/backup.sh "<message>"` at the end of every work session.
+
+---
+Task ID: BAK-3
+Agent: Z.ai Code (main agent, direct execution)
+Task: Post-first-sync verification and hygiene pass on the mirror.
+
+Work Log:
+- Verified remote state: `git ls-remote origin main` (8d218d9) == local HEAD; contents API HTTP 200 on canary docs/04-image-catalog-full.md; full tree confirmed (README, docs/, data/, db/, scripts/, src/, prisma/, worklog.md, configs).
+- First-sync detail: remote held GitHub's repo-creation stub README → backup.sh's pull --rebase hit an add/add conflict on README.md; resolved in favor of ours (stage :3), rebase --continue, push clean. Should not recur.
+- Hygiene: `.env` was tracked despite `.gitignore` (committed before the rule existed — tracked files override ignore patterns). Contents audited: single line, sandbox `DATABASE_URL` — **no secrets**. Untracked via `git rm --cached .env` (local file preserved) so any future secret written to .env can never silently enter a backup. docs/08 §5 history row added.
+
+Stage Summary:
+- Mirror verified end-to-end; `.env` untracked; history retains the pre-fix blob (harmless: DATABASE_URL only, private repo).
+- Lesson recorded for future repos: audit `git ls-files` for ignore-rule bypasses after the first push.
