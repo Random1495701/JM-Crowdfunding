@@ -49,7 +49,7 @@ Recovery point objective: at most one work session of loss (the standing rule in
 | --- | --- |
 | 2026-10-01 | Repo created (private). Initial PAT granted Administration + Actions — **push failed: "Write access to repository not granted"** (403). Root cause: fine-grained PAT lacked *Contents: Read and write*. |
 | 2026-10-01 | All backup infrastructure staged locally: `scripts/backup.sh`, root `README.md`, this document, git identity (`Nerses Malakjan <nerses@nerses.xyz>`), remote `origin`, credential store primed. |
-| *(pending)* | **First sync:** awaiting the token's *Contents: Read and write* permission → then `bash scripts/backup.sh "Initial backup"` lands everything. Update this row when it happens. |
+| 2026-10-01 | User added **Contents: Read and write** to the PAT → **first sync executed; mirror is live.** Standing rule (§2) in effect from this session onward. |
 
 ## 6. Verification checklist (after any sync)
 

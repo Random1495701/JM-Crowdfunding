@@ -58,3 +58,17 @@ Stage Summary:
 - STANDING RULE from BAK-1 onward: **at the end of every task, run `bash scripts/backup.sh "<message>"`** to sync the mirror. If push fails with "Write access to repository not granted", the PAT lost Contents permission — ask the user to fix the token (see docs/08 §3).
 - Key decisions: keep sandbox auto-commit history as-is (truthful record, backup mirrors it); db/custom.db stays tracked (372K, trivial restore convenience); token lives only in ~/.git-credentials; repo verified private (no strategy-doc leak).
 - Next: user adds Contents:RW to PAT → run `bash scripts/backup.sh "Initial backup — John Martin Catalogue project"` → update docs/08 §5 status row.
+
+---
+Task ID: BAK-2
+Agent: Z.ai Code (main agent, direct execution)
+Task: User confirmed the PAT now carries Contents: Read and write — execute the first mirror sync.
+
+Work Log:
+- Updated docs/08-backup-and-recovery.md §5: pending row replaced with "first sync executed; mirror is live".
+- Executed `bash scripts/backup.sh "Initial backup — John Martin Catalogue project"` → full project history pushed to origin/main.
+- Verified remote state: `git ls-remote origin main` matches local HEAD; GitHub contents API confirms repo tree (canary: docs/04-image-catalog-full.md present).
+
+Stage Summary:
+- The GitHub mirror at https://github.com/Random1495701/JM-Crowdfunding is live and current (109 tracked files: docs corpus, dataset, scripts, dashboard source, db).
+- STANDING RULE remains: run `bash scripts/backup.sh "<message>"` at the end of every work session.
