@@ -13,10 +13,12 @@ Every John Martin image sold today sits in one of four layers. None of them occu
 | --- | --- | --- | --- |
 | **Commodity posters** | Etsy sellers, Amazon, Walmart marketplace | **[verified]** Etsy CA$19–48; mass posters c. $10–30 | None — different buyer, different quality promise |
 | **Hand-painted replicas** | Commission painters on art-replica sites | ~$250 **[verified as a price point, single seller sampled]** | None — one-off craft, not editioned product |
-| **Museum retail / print-on-demand** | King & McGaw (UK, holds Tate etc. licences), museum shops | **Pricing TBD** — site search failed during the research pass; this is the one real gap in the competitive picture | Indirect — proves demand, but their model is open-ended POD, not numbered editions |
-| **Premium limited editions** | — | — | **VACANT.** No James Jean-tier offering (numbered, certified, premium paper, collector packaging) exists for Martin **[directional — needs the manual re-scan]** |
+| **Museum retail / print-on-demand** | King & McGaw (UK, holds Tate etc. licences), museum shops, Fine Art America / Pixels | King & McGaw comparable framed pre-1900 works: £160–175 **[verified]**; FAA carries *Belshazzar* POD **[verified]** | Indirect — **and vacant for Martin specifically: K&M carries zero John Martin works (artist URL 404s; catalogue search returns Gwen John / John Soane / an Aston Martin / a church) [verified 2026-10-01]** |
+| **Premium limited editions** | — (channel category exists: LUMAS — 5,000+ signed editions, 19 galleries; Artsy editions; ArtStar — but nobody applies it to legacy public-domain painters) | — | **VACANT — and structurally so.** No James Jean-tier offering (numbered, certified, premium paper, collector packaging) exists for Martin **[structure verified 2026-10-01]** |
 
-**The whitespace thesis:** Martin's brand equity (Tate retrospective, apocalyptic-sublime aesthetic, deep story stack) is monetised today only at the commodity layer. The premium limited-edition layer — the one where an operator with crowdfunding expertise and design taste competes on curation, not on price — is empty.
+**The mechanism behind the vacancy [verified reasoning]:** museum-feed retailers build catalogues on *licensed* images; Martin's work is public domain and his major holders are open-access, so **there is no licensing revenue moat — hence no retailer has an incentive to merchandise him at all**. King & McGaw holds the Tate licence, sells Tate-held artists… and carries none of Martin. The same legal fact that makes our sourcing costless (`02`) is the fact that emptied the market. Our moat therefore cannot be image exclusivity: it is curation, editioning discipline, certification and story. Full audit: `09-market-plan-audit.md §0`.
+
+**The whitespace thesis:** Martin's brand equity (Tate retrospective, apocalyptic-sublime aesthetic, deep story stack) is monetised today only at the commodity layer. The premium limited-edition layer — the one where an operator with crowdfunding expertise and design taste competes on curation, not on price — is empty. **And the emptiness is structural, not an oversight** (see the mechanism note above).
 
 ## 2. Audiences
 
@@ -40,6 +42,7 @@ Copy-ready beats for the campaign, in rough priority order:
 6. **The visual prophet of disaster cinema** — every apocalypse blockbuster descends from *The Great Day of His Wrath*.
 7. **The original crowdfunder** — his *Paradise Lost* mezzotints issued by subscription in parts, 1824–27: the campaign writes itself ("we are finishing what he started").
 8. **A private collection hero** — *Belshazzar's Feast* itself is privately held; the folio brings the inaccessible home.
+9. **The £1.5M watercolour** — *The Destruction of Pharaoh's Host* set an artist record at £758,050 (Christie's 2012), was export-barred at **£1,509,102** (2018, gov.uk RCEWA), and now sits in the Getty. And a Turner-nominated contemporary's copy of *The Great Day of His Wrath* — Glenn Brown's *The Tragic Conversion of Salvador Dalí (After John Martin)* — sold for **£5,161,250**. The originals are millionaire objects; the certified edition is the accessible way to own the image. **[verified: gov.uk; Glenn Brown corroborated ×2]**
 
 ## 4. Positioning sketch
 
@@ -51,8 +54,8 @@ Differential vs every existing layer: **certified editions + provenance discipli
 
 | # | Question | How to close it |
 | --- | --- | --- |
-| 5.1 | King & McGaw pricing for Martin prints (and whether they even carry him) | Manual site browse (search URL failed in the automated pass) |
-| 5.2 | Redbubble / Society6 Martin inventory | Manual scan — establishes the true commodity ceiling |
-| 5.3 | eBay sold-listings history for Martin posters/prints | Price-anchor data for the premium ladder |
-| 5.4 | Auction results for Martin originals (as PR price-anchors: "an original fetched $X; ours is the certified way to own the image") | Public auction databases |
+| 5.1 | ~~King & McGaw pricing for Martin prints~~ | **CLOSED 2026-10-01** — zero Martin works carried; museum-retail layer absent for him (see `09 §0` F1) |
+| 5.2 | Redbubble / Society6 Martin inventory | Manual scan — establishes the true commodity ceiling (FAA confirmed carrying *Belshazzar* POD) |
+| 5.3 | eBay sold-listings history for Martin posters/prints + LUMAS/Artsy edition sold-prices | Price-anchor data for the premium ladder (`09 §2.1 D1`) |
+| 5.4 | ~~Auction results for Martin originals~~ | **CLOSED 2026-10-01** — *Pharaoh's Host*: £107,800 (1991) → £758,050 (2012) → £1,509,102 export bar (2018) → Getty; Glenn Brown "after Martin" £5,161,250 (`09 §0` F2) |
 | 5.5 | Full operator crowdfunding tally (for campaign credibility copy) | Nerses's own KS/BackerKit records |

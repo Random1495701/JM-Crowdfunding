@@ -86,3 +86,25 @@ Work Log:
 Stage Summary:
 - Mirror verified end-to-end; `.env` untracked; history retains the pre-fix blob (harmless: DATABASE_URL only, private repo).
 - Lesson recorded for future repos: audit `git ls-files` for ignore-rule bypasses after the first push.
+
+---
+Task ID: MKT-1
+Agent: Z.ai Code (main agent, direct execution)
+Task: Return to market planning — investigate current state, identify gaps, improvements, and scope-expansion opportunities.
+
+Work Log:
+- Audited existing market assets (05/06/07): strong on strategy narrative + product-sourcing fit; weak on quantification (pricing, demand, unit economics) and go-to-market mechanics (channels, list-building, timeline).
+- Fresh research pass (web_search + direct crawls, working around 429s):
+  - **King & McGaw: ZERO John Martin works** — solved their JS search via the site's own opensearch.xml template (`/prints?q=`); artist URL 404s; category-filtered pages static-parseable; comparable framed pre-1900 works £160–175.
+  - **Auction anchors from gov.uk (RCEWA export bar, verified):** Pharaoh's Host watercolour — £107,800 (Sotheby's 1991) → £758,050 (Christie's 2012 lot 139) → £1,509,102 export bar (2018) → Getty. Glenn Brown "After John Martin" £5,161,250 (corroborated ×2, house/date unconfirmed).
+  - **Stålenhag precedent pattern** verified via Wikipedia (multiple KS campaigns → trade editions → Netflix); totals unverified (KS blocks static fetch — 5.7KB challenge page).
+  - Premium-edition retail structure (LUMAS/Artsy/ArtStar) exists as channel category, unapplied to legacy PD painters; FAA carries Belshazzar POD; oracle-deck KS typically modest (€10.8K verified example) → tarot demoted to campaign add-on.
+  - Naming risk noted: "John Martin Gallery" (Mayfair) trades — avoid gallery-style brand naming.
+- Wrote `docs/09-market-plan-audit.md`: fresh findings F1–F4 + the structural-vacancy mechanism (PD + open access = no licensing moat = no retailer incentive — the same fact that makes our COGS $0 emptied the market; our moat = curation/editioning/certification/story); asset inventory with confidence; gap analysis (6 data gaps D1–D6, 7 strategy gaps S1–S7, 4 validation gaps V1–V4); improvements I1–I6 (incl. standing source-tag convention for market claims); scope-expansion options ranked by evidence×fit×effort (panorama scroll & mezzotint subscription = strong; tarot = add-on; engineering-drawings line = cult favourite; channel scope incl. museum shops — structurally open to PD products; deliberate non-expansions incl. no AI-generated "new Martins"); updated register Q9–Q11; next-step menu (D2 comparables → D1 sold-prices → D3 demand census → S2 unit economics).
+- Patched corpus: 05 (layer model F1 refinement + mechanism note + story beat 9 + closed Q5.1/Q5.4), 06 (tarot demotion, auction PR anchor in cost notes), 07 (confidence ledger additions, tool-quirk rows for K&M opensearch trick + FAA 429 + KS challenge page, register supersession note, session-5 timeline row), README (doc 09 row).
+
+Stage Summary:
+- Deliverable: `docs/09-market-plan-audit.md` + corpus patches; corpus now 10 files.
+- Key strategic upgrade: whitespace thesis now carries a *mechanism* (why the market is empty) and auction-grade price anchors (originals £1.5M / after-Martin £5.16M) — investor-grade narrative.
+- G1 (market pricing check) substantially closed; Q2 closed; Q5.4 closed; new top priorities Q9 (sold-price benchmarks + campaign comparables) and Q10 (demand sizing).
+- Standing conventions reinforced: source-tag every market claim; session-end `backup.sh` sync.

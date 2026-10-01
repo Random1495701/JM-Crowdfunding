@@ -27,6 +27,7 @@ Owner: Nerses Malakjan ([nerses.xyz](https://www.nerses.xyz)) · Corpus compiled
 | [`06-product-and-crowdfunding.md`](06-product-and-crowdfunding.md) | Product architecture, precedents, campaign blueprint, decision gates |
 | [`07-research-log.md`](07-research-log.md) | Methods, tool quirks, confidence ledger, next-step menu |
 | [`08-backup-and-recovery.md`](08-backup-and-recovery.md) | GitHub mirror: sync & restore procedures, credential handling |
+| [`09-market-plan-audit.md`](09-market-plan-audit.md) | Market-planning audit: fresh findings, gap register, improvements, scope-expansion options |
 
 ## Dataset snapshot (gathered 2026-10-01)
 

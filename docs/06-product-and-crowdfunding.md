@@ -12,7 +12,7 @@
 | Entry | **Postcard / small-format set** (16–24 cards) | Open or large | $25–35 | **Ready today** — 200+ Tier 1 scans at card scale, including the full Tate triptych panels |
 | Core | **The Elephant Folio** — unbound art book: loose framable plates in a solander case + essay booklet | 500–1,000 numbered | $400–750 | **Viable today** — the "elephant fifteen" (`03 §4`) is exactly a 12–15 plate folio; Yale direct ingestion widens the pool; Tate triptych decision (`02 §8`) determines whether the three hero panels appear as oils or as mezzotints |
 | Premium | **Limited giclée prints** (A2–A0) | 100–300 per work | $90–450 | **Viable today** — 84 Tier 1 scans at ≥3,000 px; the *Paradise Lost* mezzotint edition (24 plates at ~5.7K px) can ship as its own series |
-| Stretch | Tarot/oracle deck · puzzle · panorama scroll · gold-foil screen print · backlit LED piece | — | — | Tarot: *The Tower* = *The Great Day of His Wrath* is the campaign's viral image. Panorama scroll: the stitched Commons panoramas are literally this product. All others: post-campaign stretch goals |
+| Stretch | Panorama scroll / frieze (the stitched triptych files are literally this product) · **mezzotint subscription series** (24 Rijksmuseum plates, “in parts” as Martin did) · tarot/oracle deck **as campaign add-on / stretch goal only** (standalone deck campaigns run modest totals — verified example €10.8K) · puzzle · gold-foil screen print · backlit LED piece | — | — | Panorama + subscription: strong, unique formats; tarot demoted to add-on per market evidence (`09 §4.1`) |
 
 ### The mezzotint edition (recommended first premium release)
 
@@ -52,5 +52,6 @@ Nothing advances until all five are green:
 ## 5. Cost structure notes (for the eventual P&L)
 
 - **Image licensing COGS: $0** for the entire Tier 1 catalogue — the structural advantage of the sourcing discipline. The only possible licence spend is the Tate triptych quote (G2), priced against using it in the folio's premium tier only.
+- **PR price-context [verified]:** the originals are millionaire objects — *Pharaoh's Host* was export-barred at £1,509,102 and lives at the Getty; Glenn Brown's painting *after* Martin made £5.16M (`05 §3` beat 9). The certified edition is the accessible ownership of that class of object — anchor copy for premium tiers, not a cost line, but it disciplines pricing psychology at the top of the ladder.
 - Premium product costs concentrate in **paper, printing, packaging, and certification** (numbered certificates, provenance booklets — the `02 §5` credit-line practice, printed).
 - The folio's margin profile is the strongest: unbound plates avoid binding costs and match the Audubon precedent buyers already romanticise.
