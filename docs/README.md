@@ -13,7 +13,7 @@ Owner: Nerses Malakjan ([nerses.xyz](https://www.nerses.xyz)) · Corpus compiled
 | --- | --- |
 | Is it legal? | **Yes, with conditions** — the work is public domain worldwide; the conditions are sourcing discipline, codified as a four-tier freedom-of-use system |
 | Is the material available? | **Yes, broadly solved** — 268 images catalogued; 237 fully unrestricted; 84 print-ready at ≥3,000 px; 15 at elephant-folio scale |
-| Is there a market gap? | **The premium limited-edition layer is vacant** (commodity posters and museum POD exist; no numbered, certified editions) |
+| Is there a market gap? | **The premium limited-edition layer is vacant** (commodity posters and museum POD exist; no numbered, certified editions) — and the gap is now **measured**: Martin sells at $15–54 today, museum retail and premium editions carry zero of his works, originals sit at £1.5M+ (`10`) |
 
 ## The corpus
 
@@ -28,6 +28,7 @@ Owner: Nerses Malakjan ([nerses.xyz](https://www.nerses.xyz)) · Corpus compiled
 | [`07-research-log.md`](07-research-log.md) | Methods, tool quirks, confidence ledger, next-step menu |
 | [`08-backup-and-recovery.md`](08-backup-and-recovery.md) | GitHub mirror: sync & restore procedures, credential handling |
 | [`09-market-plan-audit.md`](09-market-plan-audit.md) | Market-planning audit: fresh findings, gap register, improvements, scope-expansion options |
+| [`10-market-benchmarks.md`](10-market-benchmarks.md) | The quantification pass: verified price ladder, LUMAS premium band, campaign comparables, expectation calibration |
 
 ## Dataset snapshot (gathered 2026-10-01)
 

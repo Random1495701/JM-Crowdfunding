@@ -20,6 +20,19 @@ The audit below is grounded in a new research pass. Four findings materially cha
 
 Also noted: a contemporary gallery trades as **"John Martin Gallery" (Mayfair, London)** — a naming consideration: we avoid gallery-style naming for the brand (the working name **"The John Martin Archive"** and product names like "The Elephant Folio" are safe, distinct categories).
 
+### 0.1 Findings addendum — session 6 (2026-10-01, quantification pass)
+
+The gaps D1/D2 flagged below were attacked in a follow-up research pass; results live in full in **`10-market-benchmarks.md`**. Headlines:
+
+| # | Finding | Source & status |
+| --- | --- | --- |
+| **F5** | **The premium retail band is verified: LUMAS bestsellers run US$449–5,990 (top SKU $9,490), editions of ~100–250.** Our $90–450 giclée tier prices *below* the proven band; the folio's $400–750 sits at its lowest edge — the premium ladder is conservative, with measured headroom. LUMAS's "Masters" line is hand-signed *living* artists only (Hirst, Abramović) — the legacy-PD vacancy is confirmed at channel level. | Live page render + vision extraction + snippets — **verified** |
+| **F6** | **Campaign comparables verified:** Stålenhag *Tales from the Loop* art book **$321,680 / 3,890 backers**; *The Electric State* (2017) **SEK 3,112,511 ≈ $370–380K / 5,008 backers, 15.6× goal** — with a $41 basic book and "limited edition + prints" higher tiers (our exact ladder architecture, at our price points). KS Art category macro: $100M+ / 2M+ backers (2018). | KS page text via search index + Hyperstarter + The Verge cross-check — **verified** |
+| **F7** | **No John Martin art crowdfunding campaign has ever existed** (dedicated search; all hits are namesakes). First-mover status is itself a campaign beat. | **Directional negative** |
+| **F8** | **Martin's commodity ladder verified with prices:** eBay *Great Day* canvas $43–54; Amazon poster class ~$15–25; art.com "Premium Giclee"; Pictorem/quipham/wahooart all carry him. Combined with K&M zero and LUMAS zero: between US$54 and £1.5M there is **nothing with Martin's name on it**. | Snippets + prior crawls — **verified** |
+
+**Register effect:** D2 **closed**; D1 **substantially closed** (premium retail + commodity ladder done; eBay sold-history and BackerKit-cohort records residual → `10 §5` R1/R2); campaign base case recalibrated to **$120–350K, stretch $500K+** (`10 §3`).
+
 ---
 
 ## 1. What we have — asset inventory & confidence
@@ -46,8 +59,8 @@ Also noted: a contemporary gallery trades as **"John Martin Gallery" (Mayfair, L
 
 | # | Gap | Why it matters | How to close | Effort |
 | --- | --- | --- | --- | --- |
-| D1 | **Our-tier pricing benchmarks**: what numbered A2–A0 giclée editions of *legacy/estate-less* artists actually sell for (LUMAS, Artsy edition results, sold listings) | Anchors the $90–450 ladder to evidence | Manual LUMAS/Artsy/eBay sold-listing browse (their pages are JS-heavy; needs human or browser-agent pass) | Half-day |
-| D2 | **Comparable campaign totals** (Stålenhag's campaigns; ideally 3–5 art-monograph KS campaigns with pledge-tier structures) | Calibrates the "strong five-figure to mid six-figure" expectation; tier-design reference | KS pages block static fetch — manual browse, or agent-browser session | 1–2 hours |
+| D1 | **Our-tier pricing benchmarks**: what numbered A2–A0 giclée editions of *legacy/estate-less* artists actually sell for (LUMAS, Artsy edition results, sold listings) | Anchors the $90–450 ladder to evidence | **SUBSTANTIALLY CLOSED (session 6):** LUMAS band $449–5,990 verified; commodity ladder $15–54 verified (`10 §1–2`). Residual: eBay sold-history, Artsy editions — low value | ~~Half-day~~ → residual |
+| D2 | **Comparable campaign totals** (Stålenhag's campaigns; ideally 3–5 art-monograph KS campaigns with pledge-tier structures) | Calibrates the "strong five-figure to mid six-figure" expectation; tier-design reference | **CLOSED (session 6):** TFTL $321,680/3,890; Electric State ≈$375K/5,008 at 15.6× goal with $41-book + prints tier structure (`10 §3`) | ~~1–2 hours~~ → done |
 | D3 | **Demand-side signals per audience segment** (search volume for "John Martin print", community sizes: wojm.org.uk membership, r/… subscriber counts, #darkacademia scale) | Validates audience priority order; feeds pre-launch list targets | Google Trends + manual community census | Half-day |
 | D4 | **Etsy/Amazon commodity depth** (listing counts, price distribution, review volumes = sales proxies) | Confirms commodity ceiling and "who buys Martin today" | Etsy search pages are semi-static; manual pass | 1–2 hours |
 | D5 | **Tate Images quote** (the one possible licence cost) | Blocks G2 / triptych giclée decision | Draft quote request (Q1) | 30 min + wait |
@@ -126,7 +139,7 @@ Ranked by (evidence × fit × effort). None of these are commitments; they are d
 
 ## 5. What this changes in the plan of record
 
-1. **G1 is substantially closed** (market pricing check): the premium layer is vacant for Martin and the commodity/museum layers are mapped. Residual: D1 (our-tier sold-price benchmarks) — a half-day manual pass.
+1. **G1 is substantially closed** (market pricing check): the premium layer is vacant for Martin and the commodity/museum layers are mapped. Residual: D1 (our-tier sold-price benchmarks) — a half-day manual pass. *Session 6 update: D1/D2 now closed — see `10`; G1 can be considered **closed** for planning purposes, with R1–R4 as cosmetic residuals.*
 2. **The positioning gets sharper**: from "premium editions of a neglected painter" to **"the first editioned programme for a painter whose market emptied *because* his work became free — we're rebuilding the top of it."** That is an investor-grade one-liner.
 3. **Product emphasis shifts slightly**: panorama scroll and mezzotint subscription rise; tarot demotes to add-on.
 4. **The next research sprint is D2 + D1** (campaign comparables + sold-price benchmarks) — both need manual/browser-assisted browsing, both are pre-G3.
@@ -145,17 +158,19 @@ Supersedes `07 §4` (cross-referenced there):
 | Q6 | Sample print quality (G3) | Open — now sequenced after D1/D2 |
 | Q7 | Community pulse (G4) | Open |
 | Q8 | Full crowdfunding tally | Open (owner action) |
-| **Q9** | **New:** our-tier sold-price benchmarks (D1) + comparable campaign totals (D2) | **Open — top priority** |
+| **Q9** | **New:** our-tier sold-price benchmarks (D1) + comparable campaign totals (D2) | **SUBSTANTIALLY CLOSED (session 6)** — LUMAS band + commodity ladder + two verified campaign comparables (`10`); residuals R1/R2 (eBay sold-history, BackerKit cohort) |
 | **Q10** | **New:** demand-side sizing per audience segment (D3) | Open |
 | **Q11** | **New:** brand name clearance (post-"John Martin Gallery" finding) | Open — fold into S5 |
 
 ## 7. Next-step menu (research-only, prioritised)
 
-1. **D2 campaign comparables sprint** — manual/agent-browser pass over 3–5 art-monograph KS campaigns (Stålenhag's among them): totals, tier structures, backer counts. Feeds S1 pricing + the campaign model.
-2. **D1 sold-price benchmark pass** — LUMAS/Artsy/eBay for legacy-artist edition pricing. Closes the last pricing-data gap.
-3. **D3 demand census** — Google Trends + community sizes; converts `05 §2` from directional to sized.
-4. **S2 unit-economics skeleton** — even with placeholder COGS, the model shape (per-tier break-even) disciplines every later decision.
-5. **Q1 Tate resolution** — unchanged from before; still the cheapest hero-product unblock.
+*Re-prioritised after session 6's quantification pass (`10`) — the D1/D2 items are done:*
+
+1. **D3 demand census** — community sizes and demand signals per audience segment (the last unsized input; wojm.org.uk is bot-walled, so fold its check into G4 outreach). Converts `05 §2` from directional to sized.
+2. **S1 pricing model** — now buildable on real anchors: campaign $90–450 → post-campaign retail $350–900 → deluxe folio $900–1,200 (`10 §2`); three scenarios (conservative/base/stretch) per product.
+3. **S2 unit-economics skeleton** — per-tier COGS/break-even with placeholder inputs; G3 print proofs double as vendor quotes.
+4. **Q1 Tate resolution** — still the cheapest hero-product unblock (stitch inspection + Tate Images quote draft).
+5. **R2 BackerKit-era comparables** — one manual browse session on BackerKit's own platform cohort (2024–26) to complement the KS-era set.
 6. **S5 brand brief** — naming shortlist with clearance check (Q11).
 
 *Standing reminder: `bash scripts/backup.sh "<message>"` at session end; source-tag every new market claim (`07 §3` convention).*
