@@ -108,3 +108,30 @@ Stage Summary:
 - Key strategic upgrade: whitespace thesis now carries a *mechanism* (why the market is empty) and auction-grade price anchors (originals £1.5M / after-Martin £5.16M) — investor-grade narrative.
 - G1 (market pricing check) substantially closed; Q2 closed; Q5.4 closed; new top priorities Q9 (sold-price benchmarks + campaign comparables) and Q10 (demand sizing).
 - Standing conventions reinforced: source-tag every market claim; session-end `backup.sh` sync.
+
+---
+Task ID: MKT-2
+Agent: Z.ai Code (main agent, direct execution)
+Task: Continue the market-planning directive (report in English): verify the MKT-1 audit's backup state, then execute its declared top-priority research sprint — D2 (campaign comparables) and D1 (premium retail price benchmarks), which prior sessions could not close due to JS-rendered/bot-walled pages.
+
+Work Log:
+- Verified MKT-1 state: local HEAD ffc38eb == remote main (audit fully backed up); working tree clean. The remaining work was the audit's own top priorities: D1/D2, blocked previously by Cloudflare/bot walls.
+- Loaded agent-browser skill; attempted Kickstarter directly (project page + search.json): Cloudflare "Just a moment..." challenge defeats the rendered headless browser too. Kicktraq: 403. eBay sold search: captcha wall. Etsy: "unusual activity" wall. wojm.org.uk: JS verification challenge (never clears).
+- Pivot that worked: Google's search index carries Kickstarter page text. Via z-ai web_search snippets (with 60–90s sleeps around 429s):
+  - Simon Stålenhag "Tales from the Loop" art book KS: $321,680 / 3,890 backers [verified via KS page text in snippet].
+  - "The Electric State" KS (July 2017, Free League/Stålenhag): SEK 3,112,511 ≈ $370–380K / 5,008 backers / 15.6× goal [verified ×2: KS snippet + Hyperstarter; goal cross-checked against The Verge's contemporaneous "$23,494 goal" report, fetched via curl — $23,494 = SEK 200,000 at 2017 rates, resolving the currency ambiguity]. Tier structure via The Verge: ~$41 basic book, "limited edition copy and prints" higher tiers — our exact ladder architecture.
+  - KS Art category macro: $100M+ pledged / 2M+ backers (Aug 2018, KS's own milestone post).
+  - Negative finding: NO John Martin art crowdfunding campaign has ever existed (dedicated search; only namesake noise) [directional negative].
+- LUMAS premium retail benchmarks (agent-browser renders LUMAS fine; prices are lazy-loaded visual content, not innerText): screenshot → VLM extraction (vision skill CLI) — bestsellers page price band US$449–5,990 (top SKU $9,490, Wolfgang Uhlig CORDOAMA); representative SKU "Only In Your Heart 03", edition of 150, US$1,190, SOLD OUT [via snippet]. Masters line = hand-signed LIVING artists only (Hirst, Abramović, Araki) — channel-level confirmation that no editioned retailer merchandises legacy PD painters.
+- Martin commodity layer verified with prices via search snippets: eBay "Great Day of His Wrath" canvas $43–54 (tiered multi-buy); Amazon poster class ~$15–25 (presence verified, band directional); art.com "Premium Giclee"; Pictorem/quipham/wahooart/artsdot all carry Martin.
+- Wikipedia (curl, free channel) used to disambiguate Stålenhag campaign history (TFTL 2014/15; Electric State KS July 2017 per The Verge ref; Free League's Aug 2024 campaign was for the fifth book).
+- Wrote docs/10-market-benchmarks.md: (1) verified end-to-end price ladder — $15–54 commodity → ~$250 replica → museum retail ABSENT → premium editions ABSENT → £1.5M originals; "between $54 and £1.5M there is nothing with his name on it"; (2) LUMAS band analysis — our $90–450 giclée prices BELOW the proven $449–5,990 band → pricing is conservative; formalise campaign $90–450 → retail $350–900 → optional 100-copy deluxe folio $900–1,200; (3) campaign comparables + recalibrated expectation: base case $120–350K, stretch $500K+ (supersedes "strong five-figure to mid six-figure"); (4) methodology table (what worked: search snippets for KS totals, Hyperstarter, The Verge, browser+VLM-on-screenshot for LUMAS; what's bot-walled); (5) residual register R1–R5.
+- Patched corpus: 09 (§0.1 findings addendum F5–F8; D1 substantially closed / D2 closed; G1 closed for planning; Q9 substantially closed; next-step menu re-prioritised: D3 → S1 → S2 → Q1 → R2 → S5), 05 (layer table verified prices + measured-gap note; story beat 10 "the campaign that has never been run"; 5.2 residual-low, 5.3 substantially closed, new 5.6 closed), 06 (campaign blueprint calibrated + tier-architecture precedent; G1 closed; pricing-headroom cost note), 07 (session-6 timeline row; 4 new tool-quirk rows; 6 new verified-ledger entries; 5 new assumed entries; open-items updated; next-step menu re-prioritised; artifact inventory 10 files), README (doc 10 row + measured-gap headline verdict).
+- bun run lint → clean; bash scripts/backup.sh → commit 35cfdf0 pushed (remote verified matching).
+
+Stage Summary:
+- Deliverable: docs/10-market-benchmarks.md + corpus patches; corpus now 11 files (10 docs + README); mirror synced at 35cfdf0.
+- Quantification frontier closed: D2 CLOSED, D1 substantially closed, G1 closed for planning purposes. The market gap is now measured end-to-end, not asserted.
+- Key calibration decisions: campaign base case $120–350K (stretch $500K+); premium ladder is conservative vs the verified LUMAS band → post-campaign retail pricing $350–900 and a $900–1,200 deluxe-folio scope option validated; first-mover negative finding added as story beat 10.
+- New technique recorded for future sessions: search-snippet harvesting of KS totals (Cloudflare-proof); browser + VLM-on-screenshot retail scanning (for sites that render but hide prices from innerText).
+- Remaining residuals: R1 eBay sold-history (low value), R2 BackerKit-era cohort records (medium), R3/D3 demand sizing (now top of research menu — wojm bot-walled, folds into G4 outreach), R4 Redbubble/Society6 (low), R5 TFTL campaign year (cosmetic).
